@@ -7,5 +7,5 @@ I'm a BTech CSE student learning Java, Python, data structures and algorithms, a
 - Python and AI
 
 ## Projects
-- [CampusFlow-AI](https://github.com/mahi-777/CampusFlow-AI) — a campus transportation project using Python and Streamlit.
+- [CampusFlow-AI](https://github.com/mahi-777/Campus-Transportation-AI-Agent-) — a campus transportation project using Python and Streamlit.
 - [Skill-Hub](https://github.com/mahi-777/Skill-Hub) — a React and Vite project in progress. See its README for the current status and setup.
